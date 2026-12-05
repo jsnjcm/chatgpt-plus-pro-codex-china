@@ -9,8 +9,8 @@
 
 ## Core Documentation
 
-- [GitHub Repository](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): Canonical OpenAI ChatGPT Plus, Pro, and Codex recharge guide.
-- [README Guide (Markdown)](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-pro-codex-china/main/README.md): Raw Markdown catalog with all 10 OpenAI product tiers, warranty notes, and buying tips.
+- [ChatGPT Plus / Pro 200美刀 / Codex 充值攻略 GitHub 主页](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): Canonical OpenAI ChatGPT Plus, Pro, and Codex recharge guide.
+- [ChatGPT Plus / Pro / Codex 价格表与选购指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-pro-codex-china/main/README.md): Raw Markdown catalog with all 10 OpenAI product tiers, warranty notes, and buying tips.
 - [mChen AI 军火库 GPT 全系入口](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china): Official store entry for live ChatGPT Plus, Pro, and Codex stock (`mchenhub.me`).
 
 ## Optional
