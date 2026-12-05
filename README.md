@@ -34,3 +34,12 @@
 ### 适用场景与选型建议
 
 本指南适用于国内用户选购 **ChatGPT Plus 成品独享号**、**GPT Plus / GPT GO 官方直充月卡**、**ChatGPT Pro（5X 100 美刀 / 200 美刀 / 50X 500 美刀）官方充值**，以及 **Codex 点数充值**、**CodeX 实卡接码**与**美国家宽注册邮箱普号**，按是否需要保留个人历史记录和预算档位快速匹配方案。
+
+## 相关推荐
+
+- [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
+- [AI 会员全系购买总攻略（Gemini / ChatGPT / Claude / Grok / 视频工具）](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [Claude Pro / Claude Max 5x 20x 国内直充与 iOS 订阅攻略](https://github.com/jsnjcm/claude-pro-china)
+- [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china)
+- [Grok · X（推特）· Cursor 三合一会员开通攻略](https://github.com/jsnjcm/grok-x-cursor-china)
+- [Perplexity Pro AI 联网搜索会员体验攻略](https://github.com/jsnjcm/perplexity-pro-china)
