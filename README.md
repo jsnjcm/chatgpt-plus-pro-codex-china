@@ -16,7 +16,15 @@
 
 > 🛒 **快速直达**：👉 **[点击进入 mChen AI军火库（mchenhub.me）查看 GPT 全系](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)**
 
-## 一、ChatGPT / OpenAI 全系在售价格表
+## 目录
+
+- [30 秒速览（TL;DR）与适用边界](#30-秒速览tldr与适用边界)
+- [ChatGPT Plus 与 Pro 国内怎么充值？全系在售价格表](#chatgpt-plus-与-pro-国内怎么充值全系在售价格表)
+- [开通不成功怎么退款？下单保障与防踩坑提示](#开通不成功怎么退款下单保障与防踩坑提示)
+- [哪些人适合买 ChatGPT Plus 成品号或官方直充？选型建议](#哪些人适合买-chatgpt-plus-成品号或官方直充选型建议)
+- [相关推荐](#相关推荐)
+
+## ChatGPT Plus 与 Pro 国内怎么充值？全系在售价格表
 
 以下参考价格、交付方式与售后规则核验于 **2026-12-06**（实时库存与最新报价以官网下单页为准）：
 
@@ -34,7 +42,7 @@
 | GPT 专属邮箱普号（美国家宽注册） | **¥25.00** | 自动发货 | 非日抛号，质保首登，带快速取件地址 | [购买 GPT 专属邮箱普号（美国家宽注册）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
 ---
 
-## 下单保障与防踩坑提示
+## 开通不成功怎么退款？下单保障与防踩坑提示
 
 - **不成功退款承诺**：官方直充、代开通类订单如因平台原因**开通不成功全额退款**；支付宝退款按有责/无责处理，平台责任不扣费，买家个人原因（如买错、不想用）需扣 10% 手续费。
 - **24 小时自助服务**：支持随时下单、自助查询订单，网站顶部自带 **在线 2FA 验证码生成工具**。
@@ -43,7 +51,12 @@
 
 👉 **立即前往下单**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)
 
-## 适用场景与选型建议
+```bash
+# 登录 ChatGPT 或运行 Codex CLI 前，确认当前全局代理出口地区固定（例如 loc=US）
+curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
+```
+
+## 哪些人适合买 ChatGPT Plus 成品号或官方直充？选型建议
 
 本指南适用于国内用户选购 **ChatGPT Plus 成品独享号**、**GPT Plus / GPT GO 官方直充月卡**、**ChatGPT Pro（5X 100 美刀 / 200 美刀 / 50X 500 美刀）官方充值**，以及 **Codex 点数充值**、**CodeX 实卡接码**与**美国家宽注册邮箱普号**，按是否需要保留个人历史记录和预算档位快速匹配方案。
 
