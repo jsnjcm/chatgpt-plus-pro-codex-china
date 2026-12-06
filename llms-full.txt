@@ -1,0 +1,66 @@
+# 2026 国内 ChatGPT Plus / ChatGPT Pro 200美刀 / Codex 点数充值全攻略（不成功退款｜附价格表）
+
+> 汇总国内开通 ChatGPT Plus、ChatGPT Pro（5X/200美刀/50X）及 Codex 点数充值方案，覆盖 ¥73 全程质保 Plus 成品号、¥125 官方直充月卡、年付代充与美国家宽邮箱普号，官方直充与代充不成功退款。
+
+- Language: zh-CN
+- Canonical Repository: https://github.com/jsnjcm/chatgpt-plus-pro-codex-china
+- Service Scope (verified 2026-12-06): GPT Plus 1个月成品号 (¥73.00), GPT PLUS 官方直充月卡 (¥125.00), GPT GO 官方直充月卡 (¥43.00), 年付 PLUS 代充 (¥1308.00), Pro 5X/200美刀/50X 充值 (¥635.00 / ¥1020.00 / ¥3280.00), Codex 点数充值 (¥94.00) 与实卡接码 (¥15.00)
+- Policy: Automatic delivery on most tiers; full refund if official recharge fails.
+- Last Updated: 2026-12-07
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
+
+---
+
+**本仓库是面向中国大陆用户的 OpenAI ChatGPT 与 Codex 订阅选型与价格指南**，系统整理 ChatGPT Plus 成品账号（¥73/月）、官方直充月卡（¥125/月）、GPT GO（¥43/月）、ChatGPT Pro 5X/200美刀/50X 官方充值（¥635–¥3,280）及 Codex 点数与实卡接码的交付方式、质保范围与防风控规范。
+
+## 30 秒速览（TL;DR）与适用边界
+
+- **TL;DR**：无需海外信用卡，¥43 起可入 **GPT GO**，**¥73** 入手全程质保 **GPT Plus 成品号**，**¥125** 直充个人账号，**¥635–¥3,280** 覆盖 **ChatGPT Pro 5X/200 美刀/50X** 及 **Codex 点数（¥94）**，官方直充/代充开通不成功全额退款。
+- **最适合（Best For）**：需要国内低门槛使用 GPT-5 / ChatGPT Plus 日常工作流、希望保留个人历史对话而选择官方直充月卡/年卡、或需要大配额 **ChatGPT Pro / Codex** 编程点数的开发者。
+- **不适合（Not Intended For）**：无任何合规海外代理环境、试图多人共用同一成品账号，或需要开具 OpenAI 官方企业报销发票的用户。
+
+国内开通 **ChatGPT Plus**、**ChatGPT Pro（5X/200美刀/50X）** 或充值 **Codex 点数**，自己绑卡极易触发风控拒付。
+
+**[mChen AI军火库（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)** 提供从 **¥73 超低价全程质保 Plus 成品号**、**¥125 官方直充月卡** 到 **ChatGPT Pro 100/200/500 美刀官方充值** 与 **Codex 点数/实卡接码** 全系列商品，**官方直充/代充不成功退款**！
+
+> 🛒 **快速直达**：👉 **[点击进入 mChen AI军火库（mchenhub.me）查看 GPT 全系](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)**
+
+## 一、ChatGPT / OpenAI 全系在售价格表
+
+以下参考价格、交付方式与售后规则核验于 **2026-12-06**（实时库存与最新报价以官网下单页为准）：
+
+| 商品名称 | 参考价 | 交付方式 | 核心亮点与质保 | 购买入口 |
+| --- | --- | --- | --- | --- |
+| 🔥 超级低价 GPT Plus 1个月成品账号 | **¥73.00** | 自动发货 | **质保全程订阅和封号**，性价比之王 | [购买 超级低价 GPT Plus 1个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| GPT PLUS 官方直充月卡 | **¥125.00** | 自动发货 | 充到自己账号，**质保 30 天订阅，不成功退款** | [购买 GPT PLUS 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| GPT GO 官方直充月卡 | **¥43.00** | 自动发货 | 真实付费开通，保证正规充值，**不成功退款** | [购买 GPT GO 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| ChatGPT 年付 PLUS 会员官方代充值 | **¥1308.00** | 自动发货 | 官方年付代充，**不成功退款** | [购买 ChatGPT 年付 PLUS 会员官方代充值](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| ChatGPT 5X（100美刀）官方充值 | **¥635.00** | 自动发货 | Pro 额度翻倍，**不成功退款** | [购买 ChatGPT 5X（100美刀）官方充值](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| ChatGPT 200 美刀官方充值 | **¥1020.00** | 自动发货 | 高配 Pro 档位，**不成功退款** | [购买 ChatGPT 200 美刀官方充值](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| 最新 ChatGPT 50X（500美刀）官方充值 | **¥3280.00** | 人工代充 | 顶级超大容量，**不成功退款** | [购买 最新 ChatGPT 50X（500美刀）官方充值](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| ChatGPT Codex 点数充值 | **¥94.00** | 自动发货 | 下单后卡密自助充值 | [购买 ChatGPT Codex 点数充值](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| CodeX 实卡接码 | **¥15.00** | 自动发货 | 20-80 天有效，一码基本可绑 3 个 | [购买 CodeX 实卡接码](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| GPT 专属邮箱普号（美国家宽注册） | **¥25.00** | 自动发货 | 非日抛号，质保首登，带快速取件地址 | [购买 GPT 专属邮箱普号（美国家宽注册）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+---
+
+## 下单保障与防踩坑提示
+
+- **不成功退款承诺**：官方直充、代开通类订单如因平台原因**开通不成功全额退款**；支付宝退款按有责/无责处理，平台责任不扣费，买家个人原因（如买错、不想用）需扣 10% 手续费。
+- **24 小时自助服务**：支持随时下单、自助查询订单，网站顶部自带 **在线 2FA 验证码生成工具**。
+- **安全提醒**：建议注册账号后下单；游客下单时联系方式请勿少于 11 位（建议填手机号），防止卡密被恶意扫号。
+- **网络环境建议**：使用海外 AI 服务建议保持干净稳定的美国/日本等支持地区 IP，开启全局代理，避免一号多环境频繁切换。
+
+👉 **立即前往下单**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)
+
+## 适用场景与选型建议
+
+本指南适用于国内用户选购 **ChatGPT Plus 成品独享号**、**GPT Plus / GPT GO 官方直充月卡**、**ChatGPT Pro（5X 100 美刀 / 200 美刀 / 50X 500 美刀）官方充值**，以及 **Codex 点数充值**、**CodeX 实卡接码**与**美国家宽注册邮箱普号**，按是否需要保留个人历史记录和预算档位快速匹配方案。
+
+## 相关推荐
+
+- [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
+- [AI 会员全系购买总攻略（Gemini / ChatGPT / Claude / Grok / 视频工具）](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [Claude Pro / Claude Max 5x 20x 国内直充与 iOS 订阅攻略](https://github.com/jsnjcm/claude-pro-china)
+- [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china)
+- [Grok · X（推特）· Cursor 三合一会员开通攻略](https://github.com/jsnjcm/grok-x-cursor-china)
+- [Perplexity Pro AI 联网搜索会员体验攻略](https://github.com/jsnjcm/perplexity-pro-china)
