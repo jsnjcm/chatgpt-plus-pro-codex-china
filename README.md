@@ -21,6 +21,7 @@
 - [30 秒速览（TL;DR）与适用边界](#30-秒速览tldr与适用边界)
 - [ChatGPT Plus 与 Pro 国内怎么充值？全系在售价格表](#chatgpt-plus-与-pro-国内怎么充值全系在售价格表)
 - [开通不成功怎么退款？下单保障与防踩坑提示](#开通不成功怎么退款下单保障与防踩坑提示)
+- [常见问题与报错排查（FAQ）](#常见问题与报错排查faq)
 - [哪些人适合买 ChatGPT Plus 成品号或官方直充？选型建议](#哪些人适合买-chatgpt-plus-成品号或官方直充选型建议)
 - [相关推荐](#相关推荐)
 
@@ -55,6 +56,20 @@
 # 登录 ChatGPT 或运行 Codex CLI 前，确认当前全局代理出口地区固定（例如 loc=US）
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ```
+
+## 常见问题与报错排查（FAQ）
+
+### 提示 "Your card was declined" 或无法开通 ChatGPT Plus 怎么办？
+
+OpenAI 对国内双币卡及常见虚拟卡段风控极严，自行绑卡常出现 `"Your card was declined"` 拒付。建议改用 **ChatGPT Plus 1 个月成品账号（¥73.00，全程质保）** 或 **GPT Plus 官方直充月卡（¥125.00）**，无需绑定海外信用卡，官方直充与代充开通不成功 100% 全额退款。
+
+### 报错 "Something went wrong" 或 ChatGPT 降智怎么排查？
+
+ChatGPT 页面出现 `"Something went wrong"` 或回复异常降智，多半是当前代理节点 IP 被多人共享标记或规则模式直连暴露本地 IP。请切换干净的美国或日本静态住宅节点、开启全局代理并清理浏览器 Cookie，使用独立 Chrome Profile 重新登录即可恢复正常。
+
+### 登录 ChatGPT 成品号提示输入 6 位 2FA 验证码怎么获取？
+
+收到带 2FA 密钥的 ChatGPT 成品账号或美国家宽邮箱普号后，打开 [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) 顶部「2FA生成」工具，粘贴发货信息中的密钥即可实时生成 6 位动态验证码，无需额外下载第三方验证器即可完成首登验证。
 
 ## 哪些人适合买 ChatGPT Plus 成品号或官方直充？选型建议
 
