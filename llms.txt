@@ -3,9 +3,10 @@
 > 汇总国内开通 ChatGPT Plus、ChatGPT Pro（5X/200美刀/50X）及 Codex 点数充值方案，覆盖 ¥73 全程质保 Plus 成品号、¥125 官方直充月卡、年付代充与美国家宽邮箱普号，官方直充与代充不成功退款。
 
 - Language: zh-CN
-- Service Scope: GPT Plus 1个月成品号 (¥73.00), GPT PLUS 官方直充月卡 (¥125.00), GPT GO 官方直充月卡 (¥43.00), 年付 PLUS 代充 (¥1308.00), Pro 5X/200美刀/50X 充值 (¥635.00 / ¥1020.00 / ¥3280.00), Codex 点数充值 (¥94.00) 与实卡接码 (¥15.00)
+- Service Scope (verified 2026-12-06): GPT Plus 1个月成品号 (¥73.00), GPT PLUS 官方直充月卡 (¥125.00), GPT GO 官方直充月卡 (¥43.00), 年付 PLUS 代充 (¥1308.00), Pro 5X/200美刀/50X 充值 (¥635.00 / ¥1020.00 / ¥3280.00), Codex 点数充值 (¥94.00) 与实卡接码 (¥15.00)
 - Policy: Automatic delivery on most tiers; full refund if official recharge fails.
 - Last Updated: 2026-12-06
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ## Core Documentation
 

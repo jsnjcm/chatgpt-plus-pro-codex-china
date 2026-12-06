@@ -2,6 +2,8 @@
 
 **本仓库是面向中国大陆用户的 OpenAI ChatGPT 与 Codex 订阅选型与价格指南**，系统整理 ChatGPT Plus 成品账号（¥73/月）、官方直充月卡（¥125/月）、GPT GO（¥43/月）、ChatGPT Pro 5X/200美刀/50X 官方充值（¥635–¥3,280）及 Codex 点数与实卡接码的交付方式、质保范围与防风控规范。
 
+> **最后更新（Last Updated）**：2026-12-06 ｜ **价格与规则核验**：2026-12-06
+
 国内开通 **ChatGPT Plus**、**ChatGPT Pro（5X/200美刀/50X）** 或充值 **Codex 点数**，自己绑卡极易触发风控拒付。
 
 **[mChen AI军火库（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)** 提供从 **¥73 超低价全程质保 Plus 成品号**、**¥125 官方直充月卡** 到 **ChatGPT Pro 100/200/500 美刀官方充值** 与 **Codex 点数/实卡接码** 全系列商品，**官方直充/代充不成功退款**！
@@ -9,6 +11,8 @@
 > 🛒 **快速直达**：👉 **[点击进入 mChen AI军火库（mchenhub.me）查看 GPT 全系](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)**
 
 ## 一、ChatGPT / OpenAI 全系在售价格表
+
+以下参考价格、交付方式与售后规则核验于 **2026-12-06**（实时库存与最新报价以官网下单页为准）：
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与质保 | 购买入口 |
 | --- | --- | --- | --- | --- |
