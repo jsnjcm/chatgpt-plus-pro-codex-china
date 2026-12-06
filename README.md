@@ -4,6 +4,12 @@
 
 > **最后更新（Last Updated）**：2026-12-06 ｜ **价格与规则核验**：2026-12-06
 
+### 30 秒速览（TL;DR）与适用边界
+
+- **TL;DR**：无需海外信用卡，¥43 起可入 **GPT GO**，**¥73** 入手全程质保 **GPT Plus 成品号**，**¥125** 直充个人账号，**¥635–¥3,280** 覆盖 **ChatGPT Pro 5X/200 美刀/50X** 及 **Codex 点数（¥94）**，官方直充/代充开通不成功全额退款。
+- **最适合（Best For）**：需要国内低门槛使用 GPT-5 / ChatGPT Plus 日常工作流、希望保留个人历史对话而选择官方直充月卡/年卡、或需要大配额 **ChatGPT Pro / Codex** 编程点数的开发者。
+- **不适合（Not Intended For）**：无任何合规海外代理环境、试图多人共用同一成品账号，或需要开具 OpenAI 官方企业报销发票的用户。
+
 国内开通 **ChatGPT Plus**、**ChatGPT Pro（5X/200美刀/50X）** 或充值 **Codex 点数**，自己绑卡极易触发风控拒付。
 
 **[mChen AI军火库（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)** 提供从 **¥73 超低价全程质保 Plus 成品号**、**¥125 官方直充月卡** 到 **ChatGPT Pro 100/200/500 美刀官方充值** 与 **Codex 点数/实卡接码** 全系列商品，**官方直充/代充不成功退款**！
