@@ -75,6 +75,17 @@ ChatGPT 页面出现 `"Something went wrong"` 或回复异常降智，多半是�
 
 本指南适用于国内用户选购 **ChatGPT Plus 成品独享号**、**GPT Plus / GPT GO 官方直充月卡**、**ChatGPT Pro（5X 100 美刀 / 200 美刀 / 50X 500 美刀）官方充值**，以及 **Codex 点数充值**、**CodeX 实卡接码**与**美国家宽注册邮箱普号**，按是否需要保留个人历史记录和预算档位快速匹配方案。
 
+```mermaid
+flowchart TD
+    Start["明确 OpenAI 订阅需求"] --> Keep{"保留本人旧号历史对话?"}
+    Keep -->|是| Direct["Plus 直充 ¥125 / 年付 ¥1308 / Pro 5X-50X ¥635-¥3280"]
+    Keep -->|否| Account["低价 Plus 成品号 ¥73 全程质保 / GPT GO ¥43"]
+    Start -->|编程代理点数| Codex["Codex 点数充值 ¥94 + 实卡接码 ¥15"]
+    Direct --> Verify["美日静态全局代理 + 站内 2FA 生成器首登"]
+    Account --> Verify
+    Codex --> Verify
+```
+
 ## 相关推荐
 
 - [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
