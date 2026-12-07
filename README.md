@@ -41,6 +41,15 @@
 | ChatGPT Codex 点数充值 | **¥94.00** | 自动发货 | 下单后卡密自助充值 | [购买 ChatGPT Codex 点数充值](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
 | CodeX 实卡接码 | **¥15.00** | 自动发货 | 20-80 天有效，一码基本可绑 3 个 | [购买 CodeX 实卡接码](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
 | GPT 专属邮箱普号（美国家宽注册） | **¥25.00** | 自动发货 | 非日抛号，质保首登，带快速取件地址 | [购买 GPT 专属邮箱普号（美国家宽注册）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+
+### 官方定价基准与参考来源
+
+对照 [OpenAI ChatGPT 官方定价页（openai.com/chatgpt/pricing）](https://openai.com/chatgpt/pricing) 与实际交付成本，主流档位定量对比如下（按 1 USD ≈ 7.25 RMB 折算）：
+
+- **ChatGPT Plus（官方 $20/月，约 ¥145/月）**：**¥73.00 成品号** 较官方月费节省约 **50%**，**¥125.00 官方直充月卡** 节省约 **14%** 并保留个人历史对话与项目上下文。
+- **ChatGPT Pro（官方 $200/月，约 ¥1,450/月）**：**¥1,020.00 官方 200 美刀充值** 较官方直订低约 **30%**，同时向下延伸 **¥635.00（5X / 100 美刀）** 与 **¥3,280.00（50X / 500 美刀）** 阶梯额度。
+- **环境与出口核验参考**：代理地区与链路状态可直接通过 [Cloudflare Trace 节点检测（cloudflare.com/cdn-cgi/trace）](https://www.cloudflare.com/cdn-cgi/trace) 校验。
+
 ---
 
 ## 开通不成功怎么退款？下单保障与防踩坑提示
@@ -99,5 +108,5 @@ flowchart TD
 
 ## 更新日志
 
-- **2026-12-07**：核验并同步 [mChen AI 军火库](https://mchenhub.me/?from=61353) 最新在售价格与库存状态；补充常见报错排查 FAQ、目录锚点与 `llms-full.txt` 全量检索文档。
+- **2026-12-07**：核验并同步 [mChen AI 军火库](https://mchenhub.me/?from=61353) 最新在售价格与库存状态；补充常见报错排查 FAQ、目录锚点、`llms-full.txt` 全量检索文档，以及各章节 Answer-First 结论先导与官方美元原价基准引用。
 - **2026-12-06**：优化首屏核心定义与 `30 秒速览（TL;DR）`，统一规范化链接与 `llms.txt` 机器可读索引。
