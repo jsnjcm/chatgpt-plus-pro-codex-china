@@ -1,4 +1,4 @@
-# 2026 国内 ChatGPT Plus / ChatGPT Pro 200美刀 / Codex 点数充值全攻略（不成功退款｜附价格表）
+# 2026 国内 ChatGPT Plus / Pro / Codex 充值攻略（附价格表·不成功退款）
 
 > 汇总国内开通 ChatGPT Plus、ChatGPT Pro（5X/200美刀/50X）及 Codex 点数充值方案，覆盖 ¥73 全程质保 Plus 成品号、¥125 官方直充月卡、年付代充与美国家宽邮箱普号，官方直充与代充不成功退款。
 
@@ -6,7 +6,7 @@
 - Canonical Repository: https://github.com/jsnjcm/chatgpt-plus-pro-codex-china
 - Service Scope (verified 2026-12-06): GPT Plus 1个月成品号 (¥73.00), GPT PLUS 官方直充月卡 (¥125.00), GPT GO 官方直充月卡 (¥43.00), 年付 PLUS 代充 (¥1308.00), Pro 5X/200美刀/50X 充值 (¥635.00 / ¥1020.00 / ¥3280.00), Codex 点数充值 (¥94.00) 与实卡接码 (¥15.00)
 - Policy: Automatic delivery on most tiers; full refund if official recharge fails.
-- Last Updated: 2026-12-07
+- Last Updated: 2026-12-08
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ---
@@ -40,7 +40,7 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与质保 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| 🔥 超级低价 GPT Plus 1个月成品账号 | **¥73.00** | 自动发货 | **质保全程订阅和封号**，性价比之王 | [购买 超级低价 GPT Plus 1个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| 超级低价 GPT Plus 1个月成品账号 | **¥73.00** | 自动发货 | **质保全程订阅和封号**，性价比之王 | [购买 超级低价 GPT Plus 1个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
 | GPT PLUS 官方直充月卡 | **¥125.00** | 自动发货 | 充到自己账号，**质保 30 天订阅，不成功退款** | [购买 GPT PLUS 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
 | GPT GO 官方直充月卡 | **¥43.00** | 自动发货 | 真实付费开通，保证正规充值，**不成功退款** | [购买 GPT GO 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
 | ChatGPT 年付 PLUS 会员官方代充值 | **¥1308.00** | 自动发货 | 官方年付代充，**不成功退款** | [购买 ChatGPT 年付 PLUS 会员官方代充值](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
