@@ -79,6 +79,8 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ## 常见问题与报错排查（FAQ）
 
+> **核心定义与排查结论**：国内开通 OpenAI ChatGPT Plus（¥73 成品号 / ¥125 直充）、Pro 5X–50X（¥635–¥3,280）及 Codex 点数（¥94）出现拒付或降智，主因多为国内卡段风控与共享机场 IP。切换美/日静态住宅节点配合全局代理与独立 Chrome Profile 可稳定使用，官方直充及代充开通失败 100% 全额退款。
+
 ### 提示 "Your card was declined" 或无法开通 ChatGPT Plus 怎么办？
 
 OpenAI 对国内双币卡及常见虚拟卡段风控极严，自行绑卡常出现 `"Your card was declined"` 拒付。建议改用 **ChatGPT Plus 1 个月成品账号（¥73.00，全程质保）** 或 **GPT Plus 官方直充月卡（¥125.00）**，无需绑定海外信用卡，官方直充与代充开通不成功 100% 全额退款。
