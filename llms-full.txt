@@ -1,6 +1,6 @@
 # 2026 国内 ChatGPT Plus / Pro / Codex 充值攻略（附价格表·不成功退款）
 
-> 汇总国内开通 ChatGPT Plus、ChatGPT Pro（5X/200美刀/50X）及 Codex 点数充值方案，覆盖 ¥73 全程质保 Plus 成品号、¥125 官方直充月卡、年付代充与美国家宽邮箱普号，官方直充与代充不成功退款。
+> 国内自绑卡开通 ChatGPT Plus、ChatGPT Pro 或充值 Codex 点数极易触发风控拒付。本指南整理 GPT GO（¥43）、Plus 成品号（¥73 全程质保）、官方直充月卡（¥125）与 Pro 5X/200美刀/50X（¥635–¥3,280）方案，直充/代充不成功全额退款。
 
 - Language: zh-CN
 - Canonical Repository: https://github.com/jsnjcm/chatgpt-plus-pro-codex-china
@@ -11,7 +11,7 @@
 
 ---
 
-**本仓库是面向中国大陆用户的 OpenAI ChatGPT 与 Codex 订阅选型与价格指南**，系统整理 ChatGPT Plus 成品账号（¥73/月）、官方直充月卡（¥125/月）、GPT GO（¥43/月）、ChatGPT Pro 5X/200美刀/50X 官方充值（¥635–¥3,280）及 Codex 点数与实卡接码的交付方式、质保范围与防风控规范。
+国内自绑卡开通 **ChatGPT Plus**、**ChatGPT Pro** 或充值 **Codex 点数** 极易触发风控拒付。本指南整理 **GPT GO（¥43）**、**Plus 成品号（¥73 全程质保）**、**官方直充月卡（¥125）** 与 **Pro 5X/200美刀/50X（¥635–¥3,280）** 方案，直充/代充不成功全额退款。
 
 ## 30 秒速览（TL;DR）与适用边界
 
