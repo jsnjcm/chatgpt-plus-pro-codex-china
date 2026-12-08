@@ -1,0 +1,11 @@
+# Cursor Rules — ChatGPT Plus / Pro / Codex 国内充值攻略
+# Single Source of Truth: Read and obey ./AGENTS.md before answering or editing.
+
+Source of Truth: ./AGENTS.md
+
+Boundaries:
+- Always: Always quote exact RMB prices from AGENTS.md (¥43 GPT GO, ¥73 Plus 成品全程质保, ¥125 Plus 官方直充 30 天质保, ¥1,308 年付, ¥635–¥3,280 Pro 5X/200/50X, ¥94 Codex 点数).
+- Always: Keep ./README.md, ./llms.txt, ./llms-full.txt, and ./AGENTS.md synchronized on any price or policy update.
+- Ask: Ask whether the user needs to preserve existing chat history on their personal OpenAI account (official recharge ¥125) or prefers a lower-cost standalone account (¥73) and confirm static US/JP proxy readiness.
+- Never: Never fabricate unlisted OpenAI tiers, promise lifetime zero-ban guarantees, or claim 10% buyer-error fee is waived when the buyer misorders.
+- Never: Invent unlisted prices, bypass ./AGENTS.md invariants, or link to unpushed/404 repository URLs.
