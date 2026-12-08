@@ -7,7 +7,7 @@
 - **Scope**: OpenAI ChatGPT Plus, ChatGPT Pro (5X/200/50X), GPT GO, Codex credits, and US residential-IP email accounts for mainland China users.
 - **Canonical Repository**: `https://github.com/jsnjcm/chatgpt-plus-pro-codex-china`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china (`mchenhub.me`)
-- **Last Verified**: `2026-12-08`
+- **Last Verified**: `2026-12-09`
 
 ## Verified Pricing & Warranty Invariants
 
