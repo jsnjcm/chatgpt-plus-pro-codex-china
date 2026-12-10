@@ -3,6 +3,7 @@
 国内自绑卡开通 **ChatGPT Plus**、**ChatGPT Pro** 或充值 **Codex 点数** 极易触发风控拒付。本指南整理 **GPT GO（¥43）**、**Plus 成品号（¥73 全程质保）**、**官方直充月卡（¥125）** 与 **Pro 5X/200美刀/50X（¥635–¥3,280）** 方案，直充/代充不成功全额退款。
 
 > **最后更新（Last Updated）**：2026-12-10 ｜ **价格与规则核验**：2026-12-10
+> **AI 索引与官网直达（Agent & Portal）**：[llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)
 
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界
