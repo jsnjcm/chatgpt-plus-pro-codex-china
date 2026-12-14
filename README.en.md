@@ -1,0 +1,87 @@
+# 2026 ChatGPT Plus, Pro (5X/200/50X) & Codex China Top-Up Guide
+
+> **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
+> **Last Updated**: 2026-12-15T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [Gitingest](https://gitingest.com/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)
+
+Virtual card shutdowns and strict payment risk checks block self-service OpenAI billing in China. This guide benchmarks **GPT Go (¥39.00)**, **GPT Plus Dedicated Account (¥77.00, full-term warranty)**, **GPT Plus Official Top-Up (¥115.00)**, **Pro 5X / $200 / 50X (¥616.00 / ¥996.00 / ¥3,066.00)**, and **Codex Credits (¥88.50)**, backed by a **100% full refund** if activation fails.
+
+<a id="tldr"></a>
+## Quick Summary (TL;DR) & Scope
+
+- **Best For**: Developers comparing dedicated ChatGPT Plus accounts vs. official personal top-ups, Pro high-quota tiers, and Codex CLI credits.
+- **Not Intended For**: Users without a clean US/JP static proxy or expecting free/shared team seats.
+- **Refund & Warranty Boundary**: Platform or channel failures receive a **100% full refund with zero fees**. Buyer-side tier mistakes or voluntary cancellations of unused keys deduct a **10%** channel fee (item-specific limits such as 1-hour first-login or activation-only trials are noted in the pricing table).
+- **Guest Order Security**: Always enter an **11+ character lookup password** (your mobile number is recommended) to protect auto-delivered keys from automated scraping.
+
+**Pre-Order Proxy Exit Diagnostic CLI**: Run this command before checkout or first login to confirm a supported static residential exit (`loc=US` / `loc=JP` / `loc=GB`, never `loc=HK` / `loc=CN`) and `warp=off`:
+
+```bash
+curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
+```
+
+<a id="pricing"></a>
+## Verified RMB Pricing Table
+
+| Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
+| --- | --- | --- | --- | --- |
+| GPT Plus 1-Month Dedicated Account | **¥77.00** | Auto-Delivery | Full-term subscription & anti-ban warranty; lowest monthly entry | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| GPT Plus Official Top-Up (1 Month) | **¥115.00** | Auto-Delivery | Top-up directly to your own account; 30-day subscription warranty | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| GPT Go Official Top-Up (1 Month) | **¥39.00** | Auto-Delivery | Authentic paid entry tier; 100% refund on activation failure | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| ChatGPT Plus Annual Official Top-Up | **¥1,236.00** | Auto-Delivery | Annual official subscription recharge; 100% refund on failure | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| ChatGPT Pro 5X ($100 Tier) Top-Up | **¥616.00** | Auto-Delivery | Doubled Pro quota for sustained engineering workflows | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| ChatGPT Pro ($200 Tier) Top-Up | **¥996.00** | Auto-Delivery | High-tier Pro quota for deep reasoning and heavy usage | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| ChatGPT Pro 50X ($500 Tier) Top-Up | **¥3,066.00** | Manual Top-Up | Maximum capacity monthly compute tier; refund on failure | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| ChatGPT Codex Credits Top-Up | **¥88.50** | Auto-Delivery | Self-service key delivered after checkout for Codex CLI | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| Codex Physical SIM SMS | **¥14.20** | Auto-Delivery | Valid 20–80 days; typically binds up to 3 accounts | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| GPT US Residential Starter Email | **¥13.00** | Auto-Delivery | Non-disposable US residential account with first-login warranty | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+
+### Official USD Benchmarks & Savings
+
+- **ChatGPT Plus ($20/mo)**: Dedicated **¥77.00** or personal top-up **¥115.00** avoids virtual card failures.
+- **ChatGPT Pro ($200/mo)**: Official top-up at **¥996.00** delivers predictable RMB settlement with full refund protection on failure.
+
+<a id="howto"></a>
+## Quick Start: Order, Retrieve 2FA & Verify
+
+1. **Verify Your Proxy Exit**: Run the `cdn-cgi/trace` check above and enable global proxy mode in an isolated browser profile before opening the platform.
+2. **Checkout with 11+ Char Lookup Credential**: Select your SKU on [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) and pay via Alipay or WeChat using an **11+ character lookup password**.
+3. **Redeem & Verify Immediately**: Retrieve auto-delivered credentials or CDK keys in the top **Order Lookup (订单查询)** tab, fetch codes via the in-site **2FA Generator (2FA生成)** if needed, and verify active subscription status immediately.
+
+<a id="faq"></a>
+## Frequently Asked Questions (FAQ)
+
+### How does Codex credit recharge (¥88.50) work?
+
+Checkout delivers an instant CDK key. Use a consistent US/JP global proxy across both browser and terminal before redeeming.
+
+### What warranty covers the ¥77.00 vs. ¥115.00 Plus plans?
+
+The **¥77.00** dedicated account carries a **full-term subscription & ban warranty**, while the **¥115.00** official top-up carries a **30-day warranty**.
+
+<a id="related"></a>
+## Related Repositories
+
+- [jsnjcm](https://github.com/jsnjcm/jsnjcm)
+- [gemini-chatgpt-claude-china](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [claude-pro-china](https://github.com/jsnjcm/claude-pro-china)
+- [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)
+- [grok-x-cursor-china](https://github.com/jsnjcm/grok-x-cursor-china)
+- [perplexity-pro-china](https://github.com/jsnjcm/perplexity-pro-china)
+- [claude-pro-max-china](https://github.com/jsnjcm/claude-pro-max-china)
+- [gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial)
+- [heygen-pro-china](https://github.com/jsnjcm/heygen-pro-china)
+- [muse-ai-account](https://github.com/jsnjcm/muse-ai-account)
+- [muse-ai-china](https://github.com/jsnjcm/muse-ai-china)
+- [youtube-premium-china](https://github.com/jsnjcm/youtube-premium-china)
+
+<a id="sources"></a>
+## Official Verification Sources
+
+- **OpenAI 官方定价与权益基准**：[OpenAI ChatGPT 官方定价页（openai.com/chatgpt/pricing）](https://openai.com/chatgpt/pricing)
+- **OpenAI 账号、登录与账单支持**：[OpenAI 官方帮助中心（help.openai.com）](https://help.openai.com/)
+- **OpenAI 实时服务状态监控**：[OpenAI 系统状态页（status.openai.com）](https://status.openai.com/)
+- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+
+---
+> Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with OpenAI, Anthropic, Google, xAI, Cursor, HeyGen, Muse AI, or YouTube.

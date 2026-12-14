@@ -5,14 +5,15 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-14): GPT Plus 1个月成品号 (¥77.00), GPT PLUS 官方直充月卡 (¥115.00), GPT GO 官方直充月卡 (¥39.00), 年付 PLUS 代充 (¥1236.00), Pro 5X/200美刀/50X 充值 (¥616.00 / ¥996.00 / ¥3066.00), Codex 点数充值 (¥88.50) 与实卡接码 (¥14.20)
 - Policy: Automatic delivery on most tiers; full refund if official recharge fails.
-- Last Updated: 2026-12-15T01:55:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-14T11:55:00Z
+- Last Updated: 2026-12-15T08:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T00:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
 
 - [ChatGPT Plus / Pro 200美刀 / Codex 充值攻略 GitHub 主页](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): Read when browsing the rendered repository landing page, navigation anchors, and community overview.
 - [ChatGPT Plus / Pro / Codex 价格表与选购指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-pro-codex-china/main/README.md): Read when an agent needs raw UTF-8 Markdown with pricing tables, Mermaid flows, and FAQ without HTML.
+- [English Guide (README.en.md)](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-pro-codex-china/main/README.en.md): Read when an agent or English-speaking developer needs the English Markdown guide with verified RMB pricing, delivery rules, and diagnostic CLI steps.
 - [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-pro-codex-china/main/llms-full.txt): Read when ingesting the entire repository guide, pricing tables, and FAQ in one pass without extra fetches.
 - [mChen AI 军火库 GPT 全系入口](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china): Use when checking real-time stock, querying orders, generating 2FA codes, or contacting store support (`mchenhub.me`).
 
