@@ -1,8 +1,8 @@
 # 2026 ChatGPT Plus, Pro (5X/200/50X) & Codex China Top-Up Guide
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
-> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [Gitingest](https://gitingest.com/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)
+> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)
 
 Virtual card shutdowns and strict payment risk checks block self-service OpenAI billing in China. This guide benchmarks **GPT Go (¥39.00)**, **GPT Plus Dedicated Account (¥77.00, full-term warranty)**, **GPT Plus Official Top-Up (¥115.00)**, **Pro 5X / $200 / 50X (¥616.00 / ¥996.00 / ¥3,066.00)**, and **Codex Credits (¥88.50)**, backed by a **100% full refund** if activation fails.
 
@@ -62,26 +62,26 @@ The **¥77.00** dedicated account carries a **full-term subscription & ban warra
 <a id="related"></a>
 ## Related Repositories
 
-- [jsnjcm](https://github.com/jsnjcm/jsnjcm)
-- [gemini-chatgpt-claude-china](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
-- [claude-pro-china](https://github.com/jsnjcm/claude-pro-china)
-- [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)
-- [grok-x-cursor-china](https://github.com/jsnjcm/grok-x-cursor-china)
-- [perplexity-pro-china](https://github.com/jsnjcm/perplexity-pro-china)
-- [claude-pro-max-china](https://github.com/jsnjcm/claude-pro-max-china)
-- [gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial)
-- [heygen-pro-china](https://github.com/jsnjcm/heygen-pro-china)
-- [muse-ai-account](https://github.com/jsnjcm/muse-ai-account)
-- [muse-ai-china](https://github.com/jsnjcm/muse-ai-china)
-- [youtube-premium-china](https://github.com/jsnjcm/youtube-premium-china)
+- [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
+- [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [Claude Pro Official Top-Up & Claude MAX 5x/20x iOS CDK Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-china)
+- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥661)](https://github.com/jsnjcm/gemini-pro-china)
+- [Grok, X Premium & Cursor 3-in-1 Monthly Subscription Guide (¥65–¥1,466)](https://github.com/jsnjcm/grok-x-cursor-china)
+- [Perplexity Pro AI Search China Trial Guide](https://github.com/jsnjcm/perplexity-pro-china)
+- [Claude Pro / Max 5x & 20x Selection & Anti-Ban Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-max-china)
+- [Gemini & Antigravity 3-Month Trial Guide (¥22.90, Gemini 4 Ready)](https://github.com/jsnjcm/gemini-3month-trial)
+- [HeyGen Pro 1-Month AI Avatar Video Membership Guide (¥214.50)](https://github.com/jsnjcm/heygen-pro-china)
+- [Muse AI Dedicated Account (10/300B Quota) Purchase Guide (¥12.00)](https://github.com/jsnjcm/muse-ai-account)
+- [Muse AI 10/300B Ultra-Quota Account & 2FA Verification Guide (¥12.00)](https://github.com/jsnjcm/muse-ai-china)
+- [YouTube Premium Monthly CDK Activation Guide (¥62.00)](https://github.com/jsnjcm/youtube-premium-china)
 
 <a id="sources"></a>
 ## Official Verification Sources
 
-- **OpenAI 官方定价与权益基准**：[OpenAI ChatGPT 官方定价页（openai.com/chatgpt/pricing）](https://openai.com/chatgpt/pricing)
-- **OpenAI 账号、登录与账单支持**：[OpenAI 官方帮助中心（help.openai.com）](https://help.openai.com/)
-- **OpenAI 实时服务状态监控**：[OpenAI 系统状态页（status.openai.com）](https://status.openai.com/)
-- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+- **OpenAI Official Pricing**: [OpenAI ChatGPT Pricing (openai.com/chatgpt/pricing)](https://openai.com/chatgpt/pricing)
+- **OpenAI Account & Billing Support**: [OpenAI Help Center (help.openai.com)](https://help.openai.com/)
+- **OpenAI Live Status**: [OpenAI System Status (status.openai.com)](https://status.openai.com/)
+- **Live Stock, Order Lookup & Machine-Readable Index**: [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) | [Primary Chinese Guide (README.md)](./README.md) | [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [AGENTS.md](./AGENTS.md) | [CLAUDE.md](./CLAUDE.md) | [CITATION.cff](./CITATION.cff)
 
 ---
 > Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with OpenAI, Anthropic, Google, xAI, Cursor, HeyGen, Muse AI, or YouTube.

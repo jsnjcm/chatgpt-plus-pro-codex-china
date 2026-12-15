@@ -6,8 +6,8 @@
 - Canonical Repository: https://github.com/jsnjcm/chatgpt-plus-pro-codex-china
 - Service Scope (verified 2026-12-14): GPT Plus 1个月成品号 (¥77.00), GPT PLUS 官方直充月卡 (¥115.00), GPT GO 官方直充月卡 (¥39.00), 年付 PLUS 代充 (¥1236.00), Pro 5X/200美刀/50X 充值 (¥616.00 / ¥996.00 / ¥3066.00), Codex 点数充值 (¥88.50) 与实卡接码 (¥14.20)
 - Policy: Automatic delivery on most tiers; full refund if official recharge fails.
-- Last Updated: 2026-12-15T08:00:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T00:00:00Z
+- Last Updated: 2026-12-15T14:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T06:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 - Agent & Portal Loop: [English](./README.en.md) | [llms.txt](./llms.txt) | [AGENTS.md](./AGENTS.md) | [Gitingest 上下文](https://gitingest.com/jsnjcm/chatgpt-plus-pro-codex-china) | [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)
 
@@ -196,7 +196,7 @@ flowchart TD
 - **OpenAI 官方定价与权益基准**：[OpenAI ChatGPT 官方定价页（openai.com/chatgpt/pricing）](https://openai.com/chatgpt/pricing)
 - **OpenAI 账号、登录与账单支持**：[OpenAI 官方帮助中心（help.openai.com）](https://help.openai.com/)
 - **OpenAI 实时服务状态监控**：[OpenAI 系统状态页（status.openai.com）](https://status.openai.com/)
-- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) ｜ [English Guide (README.en.md)](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff)
 
 <a id="changelog"></a>
 ## 更新日志（Changelog）
