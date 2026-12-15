@@ -1,7 +1,7 @@
 # 2026 ChatGPT Plus, Pro (5X/200/50X) & Codex China Top-Up Guide
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)
 
 Virtual card shutdowns and strict payment risk checks block self-service OpenAI billing in China. This guide benchmarks **GPT Go (¥39.00)**, **GPT Plus Dedicated Account (¥77.00, full-term warranty)**, **GPT Plus Official Top-Up (¥115.00)**, **Pro 5X / $200 / 50X (¥616.00 / ¥996.00 / ¥3,066.00)**, and **Codex Credits (¥88.50)**, backed by a **100% full refund** if activation fails.
@@ -40,6 +40,31 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 - **ChatGPT Plus ($20/mo)**: Dedicated **¥77.00** or personal top-up **¥115.00** avoids virtual card failures.
 - **ChatGPT Pro ($200/mo)**: Official top-up at **¥996.00** delivers predictable RMB settlement with full refund protection on failure.
+
+<a id="comparison"></a>
+## ChatGPT Plus (¥77 / ¥115) vs Pro (5X / $200 / 50X) vs Codex Credits
+
+Choose **GPT Plus Dedicated Account (¥77.00)** or **Official Top-Up (¥115.00)** for standard GPT workflows, and upgrade to **ChatGPT Pro 5X (¥616.00)**, **Pro $200 (¥996.00)**, or **Pro 50X (¥3,066.00)** when hitting reasoning or context ceilings. Add **Codex Credits (¥88.50)** specifically for autonomous terminal coding sessions.
+
+| Tier Comparison | Reference Price | Official USD Benchmark | Delivery Method | Primary Advantage |
+| --- | --- | --- | --- | --- |
+| **GPT Go Official Top-Up** | ¥39.00 / mo | Entry paid tier | Auto-delivery top-up | Lowest authentic paid ChatGPT entry |
+| **GPT Plus Dedicated Account** | ¥77.00 / mo | $20/mo (~¥145) | Auto-delivery account | Saves ~47% vs USD with full-term warranty |
+| **GPT Plus Official Top-Up** | ¥115.00 / mo | $20/mo (~¥145) | Auto-delivery to own account | Retains your chat history; 30-day warranty |
+| **ChatGPT Pro 5X / $200 / 50X** | ¥616 / ¥996 / ¥3,066 | $100 / $200 / $500 | Auto / Manual top-up | Multi-fold Pro reasoning & compute quotas |
+| **Codex Credits & Physical SMS** | ¥88.50 / ¥14.20 | Pay-as-you-go / SIM | Auto-delivery CDK / SIM | Direct Codex CLI recharge; SIM binds ~3 accounts |
+
+<a id="compatibility"></a>
+## ChatGPT Plus, Pro & Codex Compatibility Matrix
+
+Maintain identical US or JP static residential exits across both your browser and terminal environment so OpenAI session tokens remain consistent during heavy Pro or Codex CLI runs.
+
+| Product / Tier | Supported Clients & Workflows | Recommended Network & Browser Setup | Warranty & Account Notes |
+| --- | --- | --- | --- |
+| **ChatGPT Plus (¥77 / ¥115)** | `chatgpt.com` Web, iOS/Android App, macOS/Windows desktop | Dedicated US/JP static residential IP (Global) + dedicated Chrome profile | ¥77 full-term anti-ban warranty; ¥115 30-day warranty; in-site 2FA lookup |
+| **ChatGPT Pro 5X / $200 / 50X** | Long-context engineering, deep research, desktop & web workspaces | Single fixed US/JP residential exit; zero rapid region switching | Recharged directly onto your own OpenAI account; 100% refund on failure |
+| **Codex Credits (¥88.50) & SIM (¥14.20)** | Codex CLI agent workflows, real-SIM OpenAI phone verification | Route terminal and browser through identical `loc=US/JP` static IP | Pair cleanly with ¥13.00 US residential starter email |
+| **GPT Go (¥39.00)** | Web & mobile light Q&A | Clean non-HK overseas static exit | Avoid shared free proxies to prevent Cloudflare `403` blocks |
 
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify
