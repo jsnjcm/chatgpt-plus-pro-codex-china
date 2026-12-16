@@ -46,6 +46,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 | CodeX 实卡接码 | **¥14.20** | 自动发货 | 20-80 天有效，一码基本可绑 3 个 | [购买 CodeX 实卡接码](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
 | GPT 专属邮箱普号（美国家宽注册） | **¥13.00** | 自动发货 | 非日抛号，质保首登，带快速取件地址 | [购买 GPT 专属邮箱普号（美国家宽注册）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
 
+<a id="official-benchmarks"></a>
 ### 官方定价基准与参考来源
 
 对照 [OpenAI ChatGPT 官方定价页（openai.com/chatgpt/pricing）](https://openai.com/chatgpt/pricing) 与实际交付成本，主流档位定量对比如下（按 1 USD ≈ 7.25 RMB 折算）：
@@ -79,6 +80,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 - **防撞库联系方式要求**：未登录下单务必填写 **11 位以上手机号或强查询口令**，防止 Codex 点数或成品号卡密被暴力猜解。
 - **OpenAI 降智与防封环境**：登录 ChatGPT Web 或调用 Codex CLI 时，需全程使用美/日静态住宅节点开启全局代理，并为不同 OpenAI 账号隔离独立 Chrome Profile。
 
+<a id="howto-steps"></a>
 ### ChatGPT Plus / Pro 下单提卡与 2FA 首登步骤
 
 完成 ChatGPT Plus / Pro 或 Codex 下单后，按「核验美/日静态全局代理 → 填写 11 位以上凭证下单 → 订单查询提卡并用 2FA 生成器取码 → 登录 chatgpt.com 核验权益」四步操作即可顺利激活。
@@ -114,14 +116,17 @@ OpenAI 对终端设备、网络出口与登录态隔离校验严格；下表汇�
 
 > **核心定义与排查结论**：国内开通 OpenAI ChatGPT Plus（¥77 成品号 / ¥115 直充）、Pro 5X–50X（¥616–¥3,066）及 Codex 点数（¥88.50）出现拒付或降智，主因多为国内卡段风控与共享机场 IP。切换美/日静态住宅节点配合全局代理与独立 Chrome Profile 可稳定使用，官方直充及代充开通失败 100% 全额退款。
 
+<a id="faq-card-declined"></a>
 ### 提示 "Your card was declined" 或无法开通 ChatGPT Plus 怎么办？
 
 OpenAI 对国内双币卡及常见虚拟卡段风控极严，自行绑卡常出现 `"Your card was declined"` 拒付。建议改用 **ChatGPT Plus 1 个月成品账号（¥77.00，全程质保）** 或 **GPT Plus 官方直充月卡（¥115.00）**，无需绑定海外信用卡，官方直充与代充开通不成功 100% 全额退款。
 
+<a id="faq-something-wrong"></a>
 ### 报错 "Something went wrong" 或 ChatGPT 降智怎么排查？
 
 ChatGPT 页面出现 `"Something went wrong"` 或回复异常降智，多半是当前代理节点 IP 被多人共享标记或规则模式直连暴露本地 IP。请切换干净的美国或日本静态住宅节点、开启全局代理并清理浏览器 Cookie，使用独立 Chrome Profile 重新登录即可恢复正常。
 
+<a id="faq-2fa-codes"></a>
 ### 登录 ChatGPT 成品号提示输入 6 位 2FA 验证码怎么获取？
 
 收到带 2FA 密钥的 ChatGPT 成品账号或美国家宽邮箱普号后，打开 [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) 顶部「2FA生成」工具，粘贴发货信息中的密钥即可实时生成 6 位动态验证码，无需额外下载第三方验证器即可完成首登验证。
@@ -147,6 +152,7 @@ flowchart TD
     Codex --> Verify
 ```
 
+<a id="vs-official-tiers"></a>
 ### GPT Plus 成品号（¥77）vs 官方直充（¥115）vs ChatGPT Pro（¥616–¥3,066）怎么选？
 
 想以最低预算稳定用上 Plus 且接受全新独享环境选 **GPT Plus 1 个月成品账号（¥77.00，质保全程订阅和封号）**；不想迁移老号历史记录选 **GPT PLUS 官方直充月卡（¥115.00，质保 30 天）**；重度研发与高并发推理则升级 **ChatGPT Pro 5X / 200 美刀 / 50X（¥616–¥3,066）** 或搭配 **Codex 点数（¥88.50）**。

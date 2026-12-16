@@ -40,6 +40,7 @@ All 10 OpenAI, ChatGPT Pro, and Codex SKUs below show live mchenhub.me Alipay an
 | Codex Physical SIM SMS | **¥14.20** | Auto-Delivery | Valid 20–80 days; typically binds up to 3 accounts | [Order Codex Physical SIM SMS](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
 | GPT US Residential Starter Email | **¥13.00** | Auto-Delivery | Non-disposable US residential account with first-login warranty | [Order GPT US Residential Starter Email](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
 
+<a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
 Benchmarked on 2026-12-16 against OpenAI's $20/mo (~¥145) Plus and $200/mo (~¥1,450) Pro tiers, mChen AI Store settles Plus Dedicated Accounts at ¥77.00 (~47% savings), Plus Official Top-Ups at ¥115.00 (~20% savings), and Pro $200 Top-Ups at ¥996.00 (~31% savings) without foreign card fees.
@@ -86,10 +87,12 @@ Activating ChatGPT Plus, Pro, or Codex Credits on mchenhub.me takes three verifi
 
 Verified on 2026-12-16, these answers clarify Codex CLI credit redemption (¥88.50 self-service CDK via Alipay or WeChat) and the exact warranty split between ¥77.00 full-term dedicated accounts and ¥115.00 30-day official personal top-ups, alongside mchenhub.me's 100% failure refund vs. 10% buyer-error policy.
 
+<a id="faq-codex-credits"></a>
 ### How does Codex credit recharge (¥88.50) work?
 
 Verified on 2026-12-16, ordering ChatGPT Codex Credits (¥88.50) auto-delivers an instant CDK key after Alipay or WeChat checkout. Align your terminal `HTTP_PROXY`/`HTTPS_PROXY` and browser to the same US or JP static residential IP (`warp=off`) before redeeming; platform failures get 100% refunds.
 
+<a id="faq-warranty-77-vs-115"></a>
 ### What warranty covers the ¥77.00 vs. ¥115.00 Plus plans?
 
 Under terms verified 2026-12-16, the ¥77.00 GPT Plus Dedicated Account (~47% below $20 USD) includes a full-term subscription and anti-ban warranty. The ¥115.00 Official Top-Up preserves your personal chat history with a 30-day warranty; buyer-error returns incur a 10% fee.
