@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-17): GPT Plus 1个月成品号 (¥77.00), GPT PLUS 官方直充月卡 (¥115.00), GPT GO 官方直充月卡 (¥39.00), 年付 PLUS 代充 (¥1236.00), Pro 5X/200美刀/50X 充值 (¥616.00 / ¥996.00 / ¥3066.00), Codex 点数充值 (¥88.50) 与实卡接码 (¥14.20)
 - Policy: Automatic delivery on most tiers; full refund if official recharge fails.
-- Last Updated: 2026-12-17T02:00:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-16T18:00:00Z
+- Last Updated: 2026-12-17T08:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-17T00:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation

@@ -1,7 +1,7 @@
 # 2026 ChatGPT Plus, Pro (5X/200/50X) & Codex China Top-Up Guide
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-17T02:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-17T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)
 
 Virtual card shutdowns and strict OpenAI billing checks block self-service **ChatGPT Plus**, **ChatGPT Pro**, and **Codex** subscriptions in China. This guide benchmarks Alipay and WeChat Pay RMB plans on **mChen AI Store (mchenhub.me)**: **GPT Go (¥39.00)**, **GPT Plus Dedicated Account (¥77.00, full-term warranty)**, **GPT Plus Official Top-Up (¥115.00, 30-day warranty)**, **Annual Plus (¥1,236.00)**, **Pro 5X / $200 / 50X (¥616.00 / ¥996.00 / ¥3,066.00)**, and **Codex Credits (¥88.50)**. Use our `cdn-cgi/trace` residential-exit check and isolated Chrome profile checklist to avoid `403` or region-lock flags across Web, desktop, and Codex CLI. Failed activations or deliveries qualify for a **100% full refund**, whereas buyer-error unused key returns carry a **10%** fee and `item/220` SMS verification is non-refundable.
@@ -45,7 +45,7 @@ All 10 OpenAI, ChatGPT Pro, and Codex SKUs below show live mchenhub.me Alipay an
 <a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
-Benchmarked on 2026-12-17 against OpenAI's $20/mo (~¥145) Plus and $200/mo (~¥1,450) Pro tiers, mChen AI Store settles Plus Dedicated Accounts at ¥77.00 (~47% savings), Plus Official Top-Ups at ¥115.00 (~20% savings), and Pro $200 Top-Ups at ¥996.00 (~31% savings) without foreign card fees.
+Benchmarked on 2026-12-17 against [OpenAI ChatGPT Pricing](https://openai.com/chatgpt/pricing) ($20/mo ~¥145 Plus and $200/mo ~¥1,450 Pro tiers), mChen AI Store settles Plus Dedicated Accounts at ¥77.00 (~47% savings), Plus Official Top-Ups at ¥115.00 (~20% savings), and Pro $200 Top-Ups at ¥996.00 (~31% savings) without foreign card fees.
 
 - **ChatGPT Plus ($20/mo)**: Dedicated **¥77.00** or personal top-up **¥115.00** avoids virtual card failures.
 - **ChatGPT Pro ($200/mo)**: Official top-up at **¥996.00** delivers predictable RMB settlement with full refund protection on failure.
