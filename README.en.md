@@ -4,12 +4,12 @@
 > **Last Updated**: 2026-12-17T13:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)
 
-Virtual card shutdowns and strict OpenAI billing checks block self-service **ChatGPT Plus**, **ChatGPT Pro**, and **Codex** subscriptions in China. This guide benchmarks Alipay and WeChat Pay RMB plans on **mChen AI Store (mchenhub.me)**: **GPT Go (¥39.00)**, **GPT Plus Dedicated Account (¥77.00, full-term warranty)**, **GPT Plus Official Top-Up (¥115.00, 30-day warranty)**, **Annual Plus (¥1,236.00)**, **Pro 5X / $200 / 50X (¥616.00 / ¥996.00 / ¥3,066.00)**, and **Codex Credits (¥88.50)**. Use our `cdn-cgi/trace` residential-exit check and isolated Chrome profile checklist to avoid `403` or region-lock flags across Web, desktop, and Codex CLI. Failed activations or deliveries qualify for a **100% full refund**, whereas buyer-error unused key returns carry a **10%** fee and `item/220` SMS verification is non-refundable.
+Virtual card shutdowns and strict OpenAI billing checks block self-service **ChatGPT Plus**, **ChatGPT Pro**, and **Codex** subscriptions in China. This guide benchmarks Alipay and WeChat Pay RMB plans on **mChen AI Store (mchenhub.me)**: **GPT Go (¥39.00)**, **GPT Plus Dedicated Account (¥77.00, full-term warranty)**, **GPT Plus Official Top-Up (¥115.00, 30-day warranty)**, **Annual Plus (¥1,236.00)**, **Pro 5X / $200 / 50X (¥626.00 / ¥996.00 / ¥3,066.00)**, and **Codex Credits (¥88.50)**. Use our `cdn-cgi/trace` residential-exit check and isolated Chrome profile checklist to avoid `403` or region-lock flags across Web, desktop, and Codex CLI. Failed activations or deliveries qualify for a **100% full refund**, whereas buyer-error unused key returns carry a **10%** fee and `item/220` SMS verification is non-refundable.
 
 <a id="tldr"></a>
 ## Quick Summary (TL;DR) & Scope
 
-Verified on 2026-12-17 for Chinese OpenAI developers, this catalog compares ¥39.00 GPT Go, ¥77.00 Dedicated Plus (full-term warranty, ~47% below $20/mo), ¥115.00 Personal Top-Up (30-day warranty), Pro 5X/200/50X (¥616–¥3,066), and ¥88.50 Codex Credits via Alipay or WeChat—all protected by 100% activation-failure refunds.
+Verified on 2026-12-17 for Chinese OpenAI developers, this catalog compares ¥39.00 GPT Go, ¥77.00 Dedicated Plus (full-term warranty, ~47% below $20/mo), ¥115.00 Personal Top-Up (30-day warranty), Pro 5X/200/50X (¥626–¥3,066), and ¥88.50 Codex Credits via Alipay or WeChat—all protected by 100% activation-failure refunds.
 
 - **Best For**: Developers comparing dedicated ChatGPT Plus accounts vs. official personal top-ups, Pro high-quota tiers, and Codex CLI credits.
 - **Not Intended For**: Users without a clean US/JP static proxy or expecting free/shared team seats.
@@ -35,7 +35,7 @@ All 10 OpenAI, ChatGPT Pro, and Codex SKUs below show live mchenhub.me Alipay an
 | GPT Plus Official Top-Up (1 Month) | **¥115.00** | Auto-Delivery | Top-up directly to your own account; 30-day subscription warranty | [Order GPT Plus Official Top-Up](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
 | GPT Go Official Top-Up (1 Month) | **¥39.00** | Auto-Delivery | Authentic paid entry tier; 100% refund on activation failure | [Order GPT Go Official Top-Up](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
 | ChatGPT Plus Annual Official Top-Up | **¥1,236.00** | Auto-Delivery | Annual official subscription recharge; 100% refund on failure | [Order ChatGPT Plus Annual Official Top-Up](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
-| ChatGPT Pro 5X ($100 Tier) Top-Up | **¥616.00** | Auto-Delivery | Doubled Pro quota for sustained engineering workflows | [Order ChatGPT Pro 5X Top-Up](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
+| ChatGPT Pro 5X ($100 Tier) Top-Up | **¥626.00** | Auto-Delivery | Doubled Pro quota for sustained engineering workflows | [Order ChatGPT Pro 5X Top-Up](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
 | ChatGPT Pro ($200 Tier) Top-Up | **¥996.00** | Auto-Delivery | High-tier Pro quota for deep reasoning and heavy usage | [Order ChatGPT Pro Top-Up](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
 | ChatGPT Pro 50X ($500 Tier) Top-Up | **¥3,066.00** | Manual Top-Up | Maximum capacity monthly compute tier; refund on failure | [Order ChatGPT Pro 50X Top-Up](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
 | ChatGPT Codex Credits Top-Up | **¥88.50** | Auto-Delivery | Self-service key delivered after checkout for Codex CLI | [Order ChatGPT Codex Credits Top-Up](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) |
@@ -53,14 +53,14 @@ Benchmarked on 2026-12-17 against [OpenAI ChatGPT Pricing](https://openai.com/ch
 <a id="comparison"></a>
 ## ChatGPT Plus (¥77 / ¥115) vs Pro (5X / $200 / 50X) vs Codex Credits
 
-Verified on 2026-12-17, GPT Plus Dedicated Accounts (¥77.00/mo, full-term warranty) save ~47% over $20/mo (~¥145) USD billing, while Official Top-Ups (¥115.00/mo, 30-day warranty) retain existing workspace history. Heavy engineering teams upgrade to Pro 5X/200/50X (¥616/¥996/¥3,066) or ¥88.50 Codex CLI Credits.
+Verified on 2026-12-17, GPT Plus Dedicated Accounts (¥77.00/mo, full-term warranty) save ~47% over $20/mo (~¥145) USD billing, while Official Top-Ups (¥115.00/mo, 30-day warranty) retain existing workspace history. Heavy engineering teams upgrade to Pro 5X/200/50X (¥626/¥996/¥3,066) or ¥88.50 Codex CLI Credits.
 
 | Tier Comparison | Reference Price | Official USD Benchmark | Delivery Method | Primary Advantage |
 | --- | --- | --- | --- | --- |
 | **GPT Go Official Top-Up** | ¥39.00 / mo | Entry paid tier | Auto-delivery top-up | Lowest authentic paid ChatGPT entry |
 | **GPT Plus Dedicated Account** | ¥77.00 / mo | $20/mo (~¥145) | Auto-delivery account | Saves ~47% vs USD with full-term warranty |
 | **GPT Plus Official Top-Up** | ¥115.00 / mo | $20/mo (~¥145) | Auto-delivery to own account | Retains your chat history; 30-day warranty |
-| **ChatGPT Pro 5X / $200 / 50X** | ¥616 / ¥996 / ¥3,066 | $100 / $200 / $500 | Auto / Manual top-up | Multi-fold Pro reasoning & compute quotas |
+| **ChatGPT Pro 5X / $200 / 50X** | ¥626 / ¥996 / ¥3,066 | $100 / $200 / $500 | Auto / Manual top-up | Multi-fold Pro reasoning & compute quotas |
 | **Codex Credits & Physical SMS** | ¥88.50 / ¥14.20 | Pay-as-you-go / SIM | Auto-delivery CDK / SIM | Direct Codex CLI recharge; SIM binds ~3 accounts |
 
 <a id="compatibility"></a>
