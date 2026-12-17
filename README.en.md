@@ -1,7 +1,7 @@
 # 2026 ChatGPT Plus, Pro (5X/200/50X) & Codex China Top-Up Guide
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-17T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-17T13:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)
 
 Virtual card shutdowns and strict OpenAI billing checks block self-service **ChatGPT Plus**, **ChatGPT Pro**, and **Codex** subscriptions in China. This guide benchmarks Alipay and WeChat Pay RMB plans on **mChen AI Store (mchenhub.me)**: **GPT Go (¥39.00)**, **GPT Plus Dedicated Account (¥77.00, full-term warranty)**, **GPT Plus Official Top-Up (¥115.00, 30-day warranty)**, **Annual Plus (¥1,236.00)**, **Pro 5X / $200 / 50X (¥616.00 / ¥996.00 / ¥3,066.00)**, and **Codex Credits (¥88.50)**. Use our `cdn-cgi/trace` residential-exit check and isolated Chrome profile checklist to avoid `403` or region-lock flags across Web, desktop, and Codex CLI. Failed activations or deliveries qualify for a **100% full refund**, whereas buyer-error unused key returns carry a **10%** fee and `item/220` SMS verification is non-refundable.
@@ -105,6 +105,8 @@ Under terms verified 2026-12-17, the ¥77.00 GPT Plus Dedicated Account (~47% be
 ## Related Repositories
 
 Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-17) for side-by-side RMB pricing from ¥12.00 to ¥3,066.00, static proxy isolation checklists, and vendor-specific troubleshooting covering OpenAI ChatGPT, Anthropic Claude, Google Gemini and Antigravity, Grok/Cursor, HeyGen, Muse AI, and YouTube Premium.
+
+> 🔥 **Featured Ready-to-Use Finished Account**: [**Muse AI Finished Account (10/300B Quota)**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · **24/7 Auto-Delivery** · **7,700+ Orders Fulfilled** · In-site 2FA Generator & **1-Hour Post-Delivery First-Login Warranty** (100% full refund on delivery/login failure) | [View Muse AI Account Guide](https://github.com/jsnjcm/muse-ai-account)
 
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
 - [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
