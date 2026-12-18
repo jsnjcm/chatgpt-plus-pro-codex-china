@@ -1,4 +1,4 @@
-# GitHub Copilot Instructions — 2026 国内 ChatGPT Plus / Pro / Codex 充值攻略（附价格表·不成功退款）
+# GitHub Copilot Instructions — ChatGPT Plus / Pro / Codex 国内充值攻略（2026 价格表·不成功退款）
 
 > Canonical Single Source of Truth: [`./AGENTS.md`](../AGENTS.md)
 
