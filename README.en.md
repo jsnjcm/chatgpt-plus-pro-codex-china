@@ -118,7 +118,7 @@ Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-17
 - [Perplexity Pro AI Search China Trial Guide](https://github.com/jsnjcm/perplexity-pro-china)
 - [Claude Pro / Max 5x & 20x Selection & Anti-Ban Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-max-china)
 - [Gemini & Antigravity 3-Month Trial Guide (¥22.90, Gemini 4 Ready)](https://github.com/jsnjcm/gemini-3month-trial)
-- [HeyGen Pro 1-Month AI Avatar Video Membership Guide (¥214.50)](https://github.com/jsnjcm/heygen-pro-china)
+- [HeyGen Pro 1-Month AI Avatar Video Membership Guide (¥201.00)](https://github.com/jsnjcm/heygen-pro-china)
 - [Muse AI Dedicated Account (10/300B Quota) Purchase Guide (¥12.00)](https://github.com/jsnjcm/muse-ai-account)
 - [Muse AI 10/300B Ultra-Quota Account & 2FA Verification Guide (¥12.00)](https://github.com/jsnjcm/muse-ai-china)
 - [YouTube Premium Monthly CDK Activation Guide (¥62.00)](https://github.com/jsnjcm/youtube-premium-china)

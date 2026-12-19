@@ -196,7 +196,7 @@ flowchart TD
 - [Perplexity Pro AI 联网搜索会员体验攻略](https://github.com/jsnjcm/perplexity-pro-china)
 - [Claude Pro / Max 5x 20x 实时价格与防封号选型指南](https://github.com/jsnjcm/claude-pro-max-china)
 - [Gemini 3 个月体验仅 ¥22.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
-- [HeyGen Pro AI 数字人视频生成会员购买攻略（¥214.50）](https://github.com/jsnjcm/heygen-pro-china)
+- [HeyGen Pro AI 数字人视频生成会员购买攻略（¥201.00）](https://github.com/jsnjcm/heygen-pro-china)
 - [Muse AI 成品账号 10/300 亿额度购买指南（¥12.00）](https://github.com/jsnjcm/muse-ai-account)
 - [Muse AI 10/300 亿超大额度成品账号购买攻略（¥12.00）](https://github.com/jsnjcm/muse-ai-china)
 - [YouTube Premium 油管会员月费 CDK 开通攻略（¥62.00）](https://github.com/jsnjcm/youtube-premium-china)
