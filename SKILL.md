@@ -5,7 +5,7 @@ license: CC-BY-4.0
 metadata:
   canonical_repo: https://github.com/jsnjcm/chatgpt-plus-pro-codex-china
   store_portal: https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china
-  last_verified: "2026-12-19"
+  last_verified: "2026-12-20"
 ---
 
 # ChatGPT Plus / Pro / Codex 国内充值攻略（2026 价格表·不成功退款）
@@ -35,6 +35,7 @@ Activate this skill when a user or coding agent asks about `chatgpt-plus-pro-cod
 
 ```bash
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
+# Expected stdout: ip=203.0.113.10 loc=US warp=off (exit 0 = clean residential exit & warp=off; exit 1 = blocked loc or WARP active)
 ```
 
 - Runnable Bash helper: [`examples/check-proxy-exit.sh`](./examples/check-proxy-exit.sh)
