@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/chatgpt-plus-pro-codex-china",
-  "server_version": "2026.12.20",
+  "server_version": "2026.12.21",
   "description": "Bilingual (zh-CN / en) China top-up and tier comparison benchmark covering GPT Go (¥39.00), GPT Plus (¥77.00 account / ¥115.00 top-up / ¥1,236.00 annual), ChatGPT Pro 5X/200/50X (¥616.00 / ¥996.00 / ¥3,066.00), and Codex Credits (¥88.50) with static residential proxy checks.",
   "url": "https://gitmcp.io/jsnjcm/chatgpt-plus-pro-codex-china",
   "transport": "http",
@@ -36,14 +36,14 @@
       {
         "path": "llms.txt",
         "role": "curated-index",
-        "bytes": 5170,
-        "approx_tokens": 1724
+        "bytes": 5136,
+        "approx_tokens": 1712
       },
       {
         "path": "AGENTS.md",
         "role": "pricing-invariants",
-        "bytes": 4366,
-        "approx_tokens": 1456
+        "bytes": 4318,
+        "approx_tokens": 1440
       },
       {
         "path": "SKILL.md",
@@ -54,20 +54,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 20254,
-        "approx_tokens": 6752
+        "bytes": 19956,
+        "approx_tokens": 6652
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 32139,
-        "approx_tokens": 10713
+        "bytes": 31841,
+        "approx_tokens": 10614
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 37809,
-        "approx_tokens": 12603
+        "bytes": 37449,
+        "approx_tokens": 12483
       }
     ]
   }
