@@ -3,7 +3,7 @@
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/chatgpt-plus-pro-codex-china",
   "server_version": "2026.12.21",
-  "description": "Bilingual (zh-CN / en) China top-up and tier comparison benchmark covering GPT Go (¥39.00), GPT Plus (¥77.00 account / ¥115.00 top-up / ¥1,236.00 annual), ChatGPT Pro 5X/200/50X (¥616.00 / ¥996.00 / ¥3,066.00), and Codex Credits (¥88.50) with static residential proxy checks.",
+  "description": "Bilingual (zh-CN / en) China top-up and tier comparison benchmark covering GPT Go (¥39.00), GPT Plus (¥77.00 account / ¥115.00 top-up / ¥1,236.00 annual), ChatGPT Pro 5X/200/50X (¥616.00 / ¥996.00 / ¥2,986.00), and Codex Credits (¥88.50) with static residential proxy checks.",
   "url": "https://gitmcp.io/jsnjcm/chatgpt-plus-pro-codex-china",
   "transport": "http",
   "endpoints": {
