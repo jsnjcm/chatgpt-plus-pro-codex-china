@@ -4,7 +4,7 @@
 
 文档同步提供 `cdn-cgi/trace` 代理出口自检、保留老号与独享成品号选型决策树，以及美国家宽普号（¥13.00）和接码（¥14.20）配套说明。平台或充值通道原因导致开通失败 **100% 原路全额退款**，买家误选档位或退未使用卡密扣除 **10%** 通道费（`item/220` 实卡接码不退款）。
 
-> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T07:35:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
+> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T13:25:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
 > **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/chatgpt-plus-pro-codex-china) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 
