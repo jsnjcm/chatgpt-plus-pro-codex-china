@@ -1,7 +1,7 @@
 # ChatGPT Plus, Pro (5X/200/50X) & Codex China Top-Up Guide (2026) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`chatgpt-plus-pro-codex-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: OpenAI ChatGPT Plus, ChatGPT Pro (5X/200/50X), GPT GO, Codex credits, and US residential-IP email accounts for mainland China users. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
