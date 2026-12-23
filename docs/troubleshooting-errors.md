@@ -1,7 +1,7 @@
 # ChatGPT Plus, Pro (5X/200/50X) & Codex China Top-Up Guide (2026) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T19:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`chatgpt-plus-pro-codex-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: OpenAI ChatGPT Plus, ChatGPT Pro (5X/200/50X), GPT GO, Codex credits, and US residential-IP email accounts for mainland China users. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
@@ -19,7 +19,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Exit codes (../examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc or WARP active
 ```
 
-**Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
+> [!WARNING]
+> **Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
 
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
@@ -72,7 +73,9 @@ OpenAI 对终端设备、网络出口与登录态隔离校验严格；下表汇�
 
 - **GPT 直充与成品号退款边界**：**GPT Plus 官方直充月卡（¥115.00）**、**年付代充（¥1,236.00）** 与 **ChatGPT Pro 5X / 200 美刀 / 50X** 充值如因平台或通道原因开通失败，**100% 原路退还**；**¥77.00 GPT Plus 成品账号**提供全程订阅与封号质保。若因买家误选档位或自愿退单，按支付宝通道规则扣除 **10%** 手续费。
 - **2FA 取码与自助查单**：带 2FA 密钥的成品号或美国家宽邮箱普号（¥13.00）支持在 [mChen AI 军火库官网](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-pro-codex-china) 顶部「订单查询」提取卡密，并直接用站内「2FA生成」实时获取 6 位验证码。
-- **防撞库联系方式要求**：未登录下单务必填写 **11 位以上手机号或强查询口令**，防止 Codex 点数或成品号卡密被暴力猜解。
+
+> [!TIP]
+> **防撞库联系方式要求**：未登录下单务必填写 **11 位以上手机号或强查询口令**，防止 Codex 点数或成品号卡密被暴力猜解。
 - **OpenAI 降智与防封环境**：登录 ChatGPT Web 或调用 Codex CLI 时，需全程使用美/日静态住宅节点开启全局代理，并为不同 OpenAI 账号隔离独立 Chrome Profile。
 
 <a id="en-faq"></a>
